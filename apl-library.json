@@ -1,0 +1,20 @@
+{
+  "name": "dbus_next",
+  "package": "dbus-next",
+  "version": "1.0.0",
+  "title": "مكتبة dbus_next — مكتبة dbus_next للغة APL للغة APL",
+  "description": "مكتبة dbus_next للغة APL. كلمات عربية للغة APL تلف حزمة dbus_next.",
+  "entry": "dbus_next_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dbus-next"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dbus_next"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dbus_next"
+}
