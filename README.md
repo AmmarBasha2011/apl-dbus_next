@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة dbus_next للغة APL
 
 مكتبة dbus_next للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dbus_next`.
